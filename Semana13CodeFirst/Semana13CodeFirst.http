@@ -1,0 +1,18 @@
+@host = http://localhost:5262
+
+GET {{host}}/api/Grades
+
+###
+GET {{host}}/api/Courses
+
+###
+GET {{host}}/api/Students/search?lastName=o
+
+###
+GET {{host}}/api/Students/by-grade?gradeName=Primero
+
+###
+GET {{host}}/api/Enrollments/by-course?courseName=Programacion
+
+###
+GET {{host}}/api/Enrollments/by-grade?gradeName=Segundo
